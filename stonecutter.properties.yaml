@@ -10,7 +10,7 @@ publish:
   curseforge: "423254"
 
 deps:
-  midnightlib: 1.9.3
+  midnightlib: 1.10.1
 
 # Supported versions and their ranges
 "1.20.1":
@@ -79,6 +79,7 @@ fabric:deps: # https://fabricmc.net/develop/
   "1.20.1":
     fabric_api: 0.92.3+1.20.1
     sodium: mc1.20.1-0.5.13-fabric
+    midnightlib: 1.9.3
   "1.21.1":
     fabric_api: 0.114.0+1.21.1
     sodium: mc1.21.1-0.8.13-fabric
@@ -133,8 +134,6 @@ neoforge:deps: # https://neoforged.net/
   "26.3":
     neoforge_loader: 26.3.0.0-beta
     sodium: 0.9.2+mc26.3
-    midnightlib: 1.9.3.1
   "26.4":
     neoforge_loader: 26.4.0.19-beta
     sodium: 0.9.4+mc26.4
-    midnightlib: 1.10.0
