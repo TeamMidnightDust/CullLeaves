@@ -1,0 +1,7 @@
+{
+	"cullleaves.midnightconfig.title":"Configurazione Cull Leaves",
+	"cullleaves.midnightconfig.enabled.tooltip":"Enables culling for leaves, providing a nice performance boost",
+	"cullleaves.midnightconfig.enabled":"Attiva il culling delle Foglie",
+	"cullleaves.midnightconfig.cullRoots.tooltip":"Disattiva/attiva il culling per le radici di mangrovia",
+	"cullleaves.midnightconfig.cullRoots":"Attiva il culling per le Radici di Mangrovia"
+}
